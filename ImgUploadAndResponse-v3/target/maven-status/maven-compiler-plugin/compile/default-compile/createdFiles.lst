@@ -1,0 +1,9 @@
+org\example\Evaluer.class
+org\example\AmazonS3Config.class
+org\example\AmazonS3Service.class
+org\example\ResponseLogic.class
+org\example\ImageDTO.class
+org\example\ImageEntity.class
+org\example\Controller.class
+org\example\ImgUpload.class
+org\example\ImageService.class

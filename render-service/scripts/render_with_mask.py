@@ -123,7 +123,7 @@ if cam:
 # --------------------------------------------------
 scene = bpy.context.scene
 scene.render.engine = 'CYCLES'
-scene.cycles.samples = 10
+scene.cycles.samples = 200
 scene.render.filepath = output_path
 
 # Try GPU

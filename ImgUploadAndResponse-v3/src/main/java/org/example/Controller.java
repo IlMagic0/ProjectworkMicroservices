@@ -113,51 +113,24 @@ public class Controller {
         );
     }
 
-    /*
-    @PostMapping("/upload-rendered")
+    @PostMapping("/upload-direct")
     @ResponseBody
-    public Map<String, Object> uploadRendered(@RequestParam("file") MultipartFile file,
-                                              @RequestParam("renderedName") String renderedName) throws IOException {
+    public Map<String, Object> checkAndUploadDirectly(@RequestParam("file") MultipartFile file) throws IOException {
         if (file.isEmpty()) {
             throw new RuntimeException("No file selected");
         }
 
-        // Read image
-        BufferedImage bufferedImage = ImageIO.read(file.getInputStream());
-        if (bufferedImage == null) {
-            throw new RuntimeException("Invalid image file");
-        }
+        ImageDTO imageDTO = imageService.processImage(file);
 
-        int width = bufferedImage.getWidth();
-        int height = bufferedImage.getHeight();
-        int[] pixelArray = bufferedImage.getRGB(0, 0, width, height, null, 0, width);
-
-        // Use the uploaded bytes directly for S3
-        byte[] fileBytes = file.getBytes();
-
-        // Create ImageDTO for tracking (optional)
-        ImageDTO imageDTO = new ImageDTO(fileBytes, renderedName, file.getContentType(), file.getSize(), height, width, pixelArray);
-
-        // Evaluate image if needed
-        boolean evaluationResult = evaluer.evaluate(imageDTO);
-        responseLogic.setMeetsCriteria(evaluationResult);
-        if (!evaluationResult) {
-            throw new RuntimeException("Rendered image does not meet criteria");
-        }
-
-        // Upload to S3 using the provided rendered name
-        boolean uploadSuccess = amazonS3Service.uploadFile(renderedName, fileBytes);
+        boolean uploadSuccess = amazonS3Service.uploadFile(imageDTO.getFileName(), file.getBytes());
         if (!uploadSuccess) {
-            throw new RuntimeException("Failed to upload the rendered file");
+            throw new RuntimeException("Failed to upload the file");
         }
 
         return Map.of(
-                "fileName", renderedName,
-                "uploadSuccess", uploadSuccess,
-                "meetsCriteria", responseLogic.isMeetsCriteria()
+                "fileName", imageDTO.getFileName(),
+                "uploadSuccess", uploadSuccess
         );
     }
-
-     */
 
 }

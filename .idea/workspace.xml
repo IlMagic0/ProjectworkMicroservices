@@ -5,14 +5,29 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="9451f1d8-3b2b-4217-a5d7-bc170e110d52" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/Client/src/main/java/io/datajek/spring/basics/client/service/BucketService.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Client/src/main/resources/static/upload-bucket.html" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Client/src/main/java/io/datajek/spring/basics/client/ByteArrayMultipartFile.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Client/src/main/java/io/datajek/spring/basics/client/controller/ImageController.java" beforeDir="false" afterPath="$PROJECT_DIR$/Client/src/main/java/io/datajek/spring/basics/client/controller/ImageController.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Client/src/main/java/io/datajek/spring/basics/client/service/ImageProcessingService.java" beforeDir="false" afterPath="$PROJECT_DIR$/Client/src/main/java/io/datajek/spring/basics/client/service/ImageProcessingService.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Client/src/main/resources/static/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/Client/src/main/resources/static/index.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Client/src/main/java/io/datajek/spring/basics/client/service/BucketService.java" beforeDir="false" afterPath="$PROJECT_DIR$/Client/src/main/java/io/datajek/spring/basics/client/service/BucketService.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Client/src/main/resources/application.properties" beforeDir="false" afterPath="$PROJECT_DIR$/Client/src/main/resources/application.properties" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ImgUploadAndResponse-v3/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/ImgUploadAndResponse-v3/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ImgUploadAndResponse-v3/src/main/java/org/example/AmazonS3Config.java" beforeDir="false" afterPath="$PROJECT_DIR$/ImgUploadAndResponse-v3/src/main/java/org/example/AmazonS3Config.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ImgUploadAndResponse-v3/src/main/java/org/example/AmazonS3Service.java" beforeDir="false" afterPath="$PROJECT_DIR$/ImgUploadAndResponse-v3/src/main/java/org/example/AmazonS3Service.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/ImgUploadAndResponse-v3/src/main/java/org/example/Controller.java" beforeDir="false" afterPath="$PROJECT_DIR$/ImgUploadAndResponse-v3/src/main/java/org/example/Controller.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ImgUploadAndResponse-v3/src/main/java/org/example/Evaluer.java" beforeDir="false" afterPath="$PROJECT_DIR$/ImgUploadAndResponse-v3/src/main/java/org/example/Evaluer.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ImgUploadAndResponse-v3/src/main/java/org/example/ImageDTO.java" beforeDir="false" afterPath="$PROJECT_DIR$/ImgUploadAndResponse-v3/src/main/java/org/example/ImageDTO.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ImgUploadAndResponse-v3/src/main/java/org/example/ImageEntity.java" beforeDir="false" afterPath="$PROJECT_DIR$/ImgUploadAndResponse-v3/src/main/java/org/example/ImageEntity.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ImgUploadAndResponse-v3/src/main/java/org/example/ImageService.java" beforeDir="false" afterPath="$PROJECT_DIR$/ImgUploadAndResponse-v3/src/main/java/org/example/ImageService.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ImgUploadAndResponse-v3/src/main/java/org/example/ImgUpload.java" beforeDir="false" afterPath="$PROJECT_DIR$/ImgUploadAndResponse-v3/src/main/java/org/example/ImgUpload.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ImgUploadAndResponse-v3/src/main/java/org/example/ResponseLogic.java" beforeDir="false" afterPath="$PROJECT_DIR$/ImgUploadAndResponse-v3/src/main/java/org/example/ResponseLogic.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ImgUploadAndResponse-v3/src/main/resources/application.properties" beforeDir="false" afterPath="$PROJECT_DIR$/ImgUploadAndResponse-v3/src/main/resources/application.properties" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ImgUploadAndResponse-v3/src/main/resources/templates/Result.html" beforeDir="false" afterPath="$PROJECT_DIR$/ImgUploadAndResponse-v3/src/main/resources/templates/Result.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ImgUploadAndResponse-v3/src/main/resources/templates/Upload.html" beforeDir="false" afterPath="$PROJECT_DIR$/ImgUploadAndResponse-v3/src/main/resources/templates/Upload.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ImgUploadAndResponse-v3/src/test/java/org/example/AppTest.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/ImgUploadAndResponse-v3/target/classes/application.properties" beforeDir="false" afterPath="$PROJECT_DIR$/ImgUploadAndResponse-v3/target/classes/application.properties" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ImgUploadAndResponse-v3/target/classes/org/example/Controller.class" beforeDir="false" afterPath="$PROJECT_DIR$/ImgUploadAndResponse-v3/target/classes/org/example/Controller.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ImgUploadAndResponse-v3/target/classes/templates/Result.html" beforeDir="false" afterPath="$PROJECT_DIR$/ImgUploadAndResponse-v3/target/classes/templates/Result.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ImgUploadAndResponse-v3/target/classes/templates/Upload.html" beforeDir="false" afterPath="$PROJECT_DIR$/ImgUploadAndResponse-v3/target/classes/templates/Upload.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/render-inclined/scripts/render_with_mask.py" beforeDir="false" afterPath="$PROJECT_DIR$/render-inclined/scripts/render_with_mask.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/render-service/scripts/render_with_mask.py" beforeDir="false" afterPath="$PROJECT_DIR$/render-service/scripts/render_with_mask.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -50,6 +65,8 @@
   "keyToString": {
     "DefaultHtmlFileTemplate": "HTML File",
     "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Notification.DisplayName-DoNotAsk-DatabaseConfigFileWatcher.found": "Database connection parameters found",
+    "Notification.DoNotAsk-DatabaseConfigFileWatcher.found": "true",
     "RequestMappingsPanelOrder0": "0",
     "RequestMappingsPanelOrder1": "1",
     "RequestMappingsPanelWidth0": "75",
@@ -67,7 +84,7 @@
     "Spring Boot.RenderServiceApplication.executor": "Run",
     "Spring Boot.ShadowmakerApplication.executor": "Run",
     "Spring Boot.WindowServiceApplication.executor": "Run",
-    "git-widget-placeholder": "WIP",
+    "git-widget-placeholder": "main",
     "ignore.virus.scanning.warn.message": "true",
     "node.js.detected.package.eslint": "true",
     "node.js.detected.package.tslint": "true",
@@ -183,6 +200,8 @@
       <workItem from="1755971597931" duration="6644000" />
       <workItem from="1755980199817" duration="29000" />
       <workItem from="1756046456120" duration="1721000" />
+      <workItem from="1756816018013" duration="1524000" />
+      <workItem from="1756817594575" duration="13000" />
     </task>
     <servers />
   </component>

@@ -33,7 +33,7 @@ public class BucketService {
      * Calls bucket-service /upload-api with the given file.
      */
     public Map<String, Object> checkAndUploadToBucket(MultipartFile file, String filename) throws IOException {
-        String url = "http://bucket-service/upload-api";
+        String url = "http://bucket-service/upload-direct";
 
         HttpHeaders headers = new HttpHeaders();
         headers.setContentType(MediaType.MULTIPART_FORM_DATA);
